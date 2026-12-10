@@ -3,128 +3,197 @@
 <img src="https://github.com/user-attachments/assets/0ec64ed1-b7d0-4c7d-8542-13c6daf19a10" width="80%" alt="A - Full CAD assembly view">
 </p>
 
-<!-- Add more renders here in the same 2-up layout as the Steam Engine / CNC repos -->
 <p align="center">
-<img src="[TODO: side view render URL]" width="45%" alt="B - Side view">
-<img src="[TODO: front/underside render URL]" width="45%" alt="C - Front view">
+<img src="[TODO: v21 hero render]" width="45%" alt="B - Hero view">
+<img src="[TODO: v21 x-ray render]" width="45%" alt="C - X-ray view">
 </p>
 
 ## Description
 
-A fully engineered **RC rock racer** built around a tubular space-frame chassis with a full roll cage. This project includes complete CAD files for the chassis, suspension, axles, and wheels of a functional off-road RC vehicle designed to crawl and race over rocky terrain. The chassis carries mounts for the motor, electronics, and battery inside the cage, while the solid front and rear axles are located by a link suspension for maximum articulation. All parts are modeled with appropriate tolerances so that once printed, lightly sanded, and cleaned, the vehicle assembles with minimal adjustment.
+A fully engineered **4WD RC rock racer** built around a triangulated tube-frame chassis designed to look like a welded rock bouncer cage. The truck is designed to be fast, handle snow and rough terrain, and climb rocks. This project includes the CAD model of the chassis, suspension, drivetrain, and electronics layout, along with a collision-check script that verifies every part clears at rest, with the suspension compressed, and drooped. The frame is designed to be SLS printed in nylon, while the parts that take the highest loads (gears, axles, shocks) are off-the-shelf metal parts so they can be replaced cheaply when they wear out.
 
 ---
 
 ## Mechanical Overview
 
-### Chassis & Roll Cage
+### Tube-Frame Chassis
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<strong>Tube-Frame Space Chassis</strong><br><br>
-The chassis is a triangulated tube-frame structure, inspired by full-scale rock bouncers and ultra4 racers. Triangulation runs through the cage and lower frame rails so that loads from landings and rollovers are spread through the whole structure instead of a single member.<br><br>
-The center of the chassis houses the drivetrain and electronics, keeping mass low and between the axles for a stable center of gravity.<br><br>
-<strong>[TODO: chassis length / wheelbase / scale (e.g. 1/10)]</strong>
+<strong>Full Triangulated Tube Frame</strong><br><br>
+The chassis has no flat plate rails; the whole frame is triangulated tube. It has level front rails, a raked windshield, a fastback roof sloping to the rear, a large X-brace on each side of the cab, a V-shaped belly, and zig-zag trusses at the front and rear. From above, it is narrow at the front, widest at the cab, and tapers toward the rear.<br><br>
+<strong>Length:</strong> ~439 mm (17 in)<br>
+<strong>Width at cab:</strong> ~167 mm<br>
+<strong>Total weight:</strong> ~2.3 kg (frame ~370 g)<br>
+<strong>Weight balance:</strong> 52% front / 48% rear
 </td>
 <td width="50%" valign="top">
-<img src="[TODO: chassis-only render URL]" width="450" alt="Chassis and Roll Cage">
+<img src="[TODO: frame-only render]" width="450" alt="Tube Frame Chassis">
 </td>
 </tr>
 </table>
 
-### Suspension & Axles
+### Suspension & Steering
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="[TODO: suspension render URL]" width="85%" alt="Suspension and Axles">
+<img src="[TODO: suspension render]" width="85%" alt="Suspension and Steering">
 </td>
 <td width="50%" valign="top">
-<strong>Solid Axle Link Suspension</strong>
+<strong>Solid Axle 4-Link Suspension</strong>
 <br><br>
-Both the front and rear use solid axles located by suspension links that run back to the frame. This setup allows each axle to articulate independently, keeping all four tires in contact with the ground over uneven rock.
+Both axles are solid and held by 4 links each (8 total). The front frame mounts were moved back so all links are about the same length (<strong>102–111 mm</strong>), letting the front and rear behave the same. All four shocks are the same length and mount at the same height, so only one shock size is needed. Each shock mount is triangulated back into the frame to resist torque twist.
 <br><br>
-<strong>[TODO: link setup (3-link / 4-link), shock type and travel]</strong>
+Front droop is limited to <strong>20 mm</strong> with limit straps to protect the front driveshaft. Steering runs through steering arms, a tie rod, and a drag link routed in front of the axle, with the servo mounted flat on the front axle. Steering stops are set at about <strong>35°</strong>, and the tires clear the frame up to 40°.
 </td>
 </tr>
 </table>
 
-### Wheels & Tires
+### 4WD Drivetrain
 
-- Large-diameter tires with aggressive paddle-style lugs for grip on rock and loose terrain
-- Beadlock-style wheels
-- **[TODO: tire diameter, wheel hex size, printed in TPU?]**
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>Power Path: Motor to Wheels</strong><br><br>
+<strong>1) Spur:</strong> 13T pinion drives a 57T spur gear (<strong>4.38:1</strong>)<br>
+<strong>2) Transfer:</strong> two 40T gears bring power down to the output shaft (1:1)<br>
+<strong>3) Driveshafts:</strong> one output shaft drives the front and rear driveshafts full time; each driveshaft telescopes with a U-joint at both ends<br>
+<strong>4) Ring & pinion:</strong> 8T pinion turns a 37T ring gear 90° (<strong>4.63:1</strong>), with the pinion 12 mm above axle center for gentle driveshaft angles<br>
+<strong>5) Open diff → axle shafts → 12 mm hex hubs</strong>, with CV joints at the front knuckles so the wheels can steer while driven<br><br>
+<strong>Overall ratio:</strong> 4.38 × 1 × 4.63 = <strong>20.3:1</strong>
+</td>
+<td width="50%" valign="top">
+<img src="[TODO: drivetrain render]" width="450" alt="4WD Drivetrain">
+</td>
+</tr>
+</table>
 
----
+The transmission sits on a reinforced **4 mm** cradle bolted across the belly, with side gussets, since every bit of motor torque passes through it. The gearbox sits at the rear of the motor so the front driveshaft stays long and shallow.
 
-## Tolerances & Fits (A1 specific)
+| Driveshaft | Compressed | At rest | Drooped |
+|---|---|---|---|
+| Front | 11° | 13° | 27° (24.6° with droop limit) |
+| Rear | 8° | 9° | 20° |
 
-- Use **+0.15 mm** clearance for high-accuracy parts or slow-speed prints
-- Use **+0.20–0.25 mm** clearance for suspension pivots, link ends, and pins
-- Screw/glue joints are reliable at **+0.15 mm**
-- Bearing seats in the axles and hubs: **[TODO]**
-- Avoid going above +0.30 mm unless intentionally creating loose pivots
+### Performance (estimated)
 
-If your printer overshoots or undershoots hole sizes, adjust tolerances by **±0.05 mm**.
-
----
-
-## Recommended Materials
-
-- **PETG:** Chassis and cage, flexible and impact-resistant for rollovers
-- **PLA+:** Mounts and brackets that need high dimensional accuracy
-- **Nylon:** Gears and high-wear drivetrain parts
-- **TPU:** Tires
-- **Metal rods:** Recommended for suspension links and pivot pins
-
-Electronics:
-
-- **[TODO: motor (brushed / brushless, size and kV)]**
-- **[TODO: ESC]**
-- **[TODO: steering servo]**
-- **[TODO: receiver / transmitter]**
-- **[TODO: battery (e.g. 2S/3S LiPo)]**
-
----
-
-## Bambu Lab A1 Recommended Settings
-
-| Setting | Recommended Value |
+| Check | Result |
 |---|---|
-| Layer Height | 0.16–0.20 mm |
-| Nozzle Diameter | 0.4 mm |
-| Wall Loops | 4–6 walls |
-| Top/Bottom Layers | 6–8 |
-| Infill Density | 30–40% (chassis), 60–80% (axles, hubs, link mounts) |
-| Infill Pattern | Gyroid |
-| Print Speed | A1 Standard preset |
-| Supports | Build plate only where needed |
-| Brim | 5–8 mm on long, thin cage members |
+| Top speed | ~35 km/h (22 mph) at 20:1 |
+| Side tip-over angle | ~54° |
+| Climb angle before flipping backward | ~56° |
+| Breakover angle | ~52° |
+| Ground clearance | 71 mm at skid plate, 46 mm at diffs |
+| Center of gravity height | ~101 mm |
+| Collisions | Zero at rest, compressed 30 mm, and drooped 20 mm |
 
-Chassis tubes should be oriented so that impact loads act across the layer lines instead of pulling directly between layers.
+---
+
+## Electronics
+
+| Component | Part | Price |
+|---|---|---|
+| Transmitter | RadioMaster Boxer (ExpressLRS) | Owned |
+| Receiver | RadioMaster ER4 ELRS PWM receiver | $14.99 |
+| Motor + ESC | 3650 4300 kV sensorless brushless + 60 A waterproof ESC | $37.48 |
+| Steering Servo | DS3225, 25 kg·cm, metal gear, waterproof | ~$26 |
+| UBEC | 8 A, set to **6 V** | ~$14 |
+| Battery | 2S LiPo, ~3200 mAh, shorty, XT60 | ~$25–35 |
+| Small parts | XT60 plugs, servo extension, heat shrink | ~$15 |
+| **Total** | (without charger) | **~$135** |
+
+**Wiring:**
+
+- **CH1:** steering servo
+- **CH2:** ESC throttle (red pin pulled so the ESC's BEC doesn't fight the UBEC)
+- **Spare port:** UBEC 6 V output, powering the receiver and servo
+- ER4 voltage wire to the battery leads for live pack voltage on the Boxer
+
+**ESC settings:** drag brake **50%+** so the truck holds on slopes, low-voltage cutoff at **3.4 V/cell (6.8 V)** so the UBEC never runs short.
+
+**Placement:** the ESC sits on the right transmission cradle bracket, the UBEC on the left, and the receiver in a sealed box behind the motor to keep out snow.
+
+| Check | Need | Have | Result |
+|---|---|---|---|
+| ESC current (20:1) | 46 A worst case | 60 A | Pass |
+| Battery current | 46 A | 160 A | Pass |
+| UBEC current | ~3 A | 8 A | Pass |
+| Receiver voltage | 4.5–8.4 V | 6 V | Pass |
+| Servo torque | ~2 kg·cm | ~23 kg·cm | Pass |
+| Motor fit | 36 × 58 mm space | 36 × 50 mm | Pass |
+
+---
+
+## Printed vs. Bought
+
+| Part | Printed or Bought | Why |
+|---|---|---|
+| Frame, cradle, mounts, brackets, skid plate, battery tray, receiver box, servo mount, snow panels | Printed (SLS nylon) | Structural shapes where custom design pays off; nylon flexes and absorbs hits |
+| Transmission gears, ring and pinion, differential gears | Bought, metal | Gear teeth take huge concentrated loads and would strip in nylon |
+| Driveshafts, CV joints, axle shafts | Bought, metal | Carry full motor torque |
+| Axle housings | Bought (v1) | Must hold gears in precise alignment |
+| Shocks, rod ends, bearings, screws | Bought | Need precision and sealing |
+
+---
+
+## Manufacturing (SLS)
+
+The frame is designed for a **Formlabs Fuse 1+** SLS printer. SLS needs no support material and prints nearly equal strength in every direction, so the full 3D tube frame can be printed as designed.
+
+- **Material:** Nylon 11 or Nylon 12 Tough (tougher in crashes and cold than standard Nylon 12)
+- **Split:** the frame is split at the dash bar into two pieces that fit the **165 × 165 × 300 mm** build volume, joined with sleeve joints
+- **Tubes:** hollow **10 mm** tubes with powder escape holes, lighter and stiffer for their weight
+- **Shock brackets:** separate bolt-on parts, so a broken bracket is a cheap reprint
+- **Threads:** metal threaded inserts at all bolt points
+
+| Material | Elongation at Break | Impact Strength (notched Izod) |
+|---|---|---|
+| Nylon 12 | 11% | 32 J/m |
+| Nylon 12 Tough | 25% | 60 J/m |
+| Nylon 11 | 40% | 71 J/m |
 
 ---
 
 ## Bill of Materials
 
-1) M3 Bolts
-2) **[TODO: bearings (size and quantity)]**
-3) **[TODO: shocks]**
-4) **[TODO: metal rods for links]**
-5) **[TODO: electronics listed above]**
+1) Electronics listed above
+2) **[TODO: front and rear axles with diffs]**
+3) **[TODO: center transmission]**
+4) **[TODO: telescoping driveshafts (2)]**
+5) **[TODO: shocks (4), ~90 mm]**
+6) **[TODO: links (8) with rod ends]**
+7) Wheels and tires: ~145 mm (5.7 in) deep-lug tires on beadlock wheels **[TODO: exact part]**
+8) M3 screws, nylon-insert locknuts, threaded inserts, bearings
+9) 2S LiPo balance charger and fireproof charging bag
 
 ---
 
 ## Notes on Assembly
 
-- Lightly sand all pivot points and link ends.
-- Dry-fit the axles and suspension links before tightening any fasteners and check that each axle articulates freely.
-- Install electronics in the chassis before fitting the upper roll cage.
-- A small amount of grease on the drivetrain gears will reduce friction and wear.
+- Remove the red wire from the ESC's receiver plug before connecting the UBEC.
+- Set and test the failsafe with the wheels off the ground: switch off the Boxer while applying throttle; the wheels must stop.
+- Set the steering endpoints on the Boxer so the servo stops just before the 35° steering stops.
+- Seal the receiver box and put dielectric grease on connectors for snow.
+- Unplug the battery after every run; the UBEC drains it even with the truck off.
+- After snow runs, dry the truck and oil the bearings to prevent rust.
+
+---
+
+## Project Status
+
+- [x] Tube-frame chassis design and collision check
+- [x] 4WD drivetrain layout (v20) and detailed drivetrain/electronics model (v21)
+- [x] Electronics selected and verified
+- [ ] SLS changes (two-piece split, narrower cab, bolt-on shock brackets, hollow tubes)
+- [ ] Snow side panels
+- [ ] Final parts list for axles, shocks, and tires
+- [ ] Final CAD and print files
+- [ ] Build and test
 
 ---
 
 ## Author's Note
 
-**[TODO: Your story — why you built it, what you learned, which CAD software you used, and how it drives. Your other repos end with "I hope you enjoy!"]**
+**[TODO: Your story — why you built it, what you learned, and how it drives. Your other repos end with "I hope you enjoy!"]**
