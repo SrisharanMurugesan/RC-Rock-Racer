@@ -1,6 +1,6 @@
 # RC-Rock-Racer
 <p align="center">
-<img src="https://github.com/user-attachments/assets/0ec64ed1-b7d0-4c7d-8542-13c6daf19a10" width="80%" alt="A - Full CAD assembly view">
+<img src="https://github.com/user-attachments/assets/5070f898-a7bb-444a-bd4b-ece69cf4d658" width="80%" alt="A - v26 full CAD assembly view">
 </p>
 
 <p align="center">
