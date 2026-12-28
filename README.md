@@ -1,12 +1,12 @@
 # RC-Rock-Racer
 
 <p align="center">
-<img src="images/hero.jpg" width="85%" alt="A - Full CAD assembly">
+<img src="https://github.com/user-attachments/assets/b6932c7f-b064-410e-bc1f-7a45936bb635" width="85%" alt="A - Full CAD assembly">
 </p>
 
 <p align="center">
-<img src="images/front.jpg" width="42%" alt="B - Front view">
-<img src="images/rear.jpg" width="42%" alt="C - Rear view">
+<img src="https://github.com/user-attachments/assets/e65534f6-40d8-4a14-be31-0ef84e1d9355" width="42%" alt="B - Front view">
+<img src="https://github.com/user-attachments/assets/ca530904-433d-439f-ad86-224dc3cacd41" width="42%" alt="C - Rear view">
 </p>
 
 ## Description
@@ -41,7 +41,7 @@ The nose and rear each bolt to the center with 12 screws. If one end breaks in a
 The white canopy opens forward to swap the batteries. Its hinge sleeves sit almost flush with the roof, and one <strong>quarter-turn latch</strong> locks it at the back.
 </td>
 <td width="54%" valign="top">
-<img src="images/frame.jpg" width="100%" alt="Exploded cage sections">
+<img src="https://github.com/user-attachments/assets/c587865a-2cad-4122-a287-1e17308a0f6b" width="100%" alt="Exploded cage sections">
 </td>
 </tr>
 </table>
@@ -51,7 +51,7 @@ The white canopy opens forward to swap the batteries. Its hinge sleeves sit almo
 <table>
 <tr>
 <td width="54%" valign="top">
-<img src="images/corner.jpg" width="100%" alt="Front left suspension corner, wheel removed">
+<img src="https://github.com/user-attachments/assets/78532cf2-887b-4639-9489-78f748336674" width="100%" alt="Front left suspension corner, wheel removed">
 </td>
 <td width="46%" valign="top">
 <strong>Double A-Arms on All Four Corners</strong><br><br>
@@ -65,8 +65,8 @@ The front wheels steer <strong>22°</strong> each way through a sliding rack, dr
 ### Drivetrain
 
 <p align="center">
-<img src="images/drive.jpg" width="49%" alt="Complete 4WD drivetrain">
-<img src="images/gear.jpg" width="46.5%" alt="Gearbox gears">
+<img src="https://github.com/user-attachments/assets/ca6f6647-a5c5-435a-afe6-7b9ae94ab94f" width="49%" alt="Complete 4WD drivetrain">
+<img src="https://github.com/user-attachments/assets/78ef997a-8f28-4058-b99a-07a9166ef0dc" width="46.5%" alt="Gearbox gears">
 </p>
 
 One motor drives both axles through a center gearbox, two telescoping driveshafts, and a differential at each end.
@@ -87,7 +87,7 @@ A small servo slides a clutch collar on the output shaft to connect or release t
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/elec.jpg" width="100%" alt="Electronics layout inside the cage">
+<img src="https://github.com/user-attachments/assets/eea5c5f0-c699-48aa-a859-8fb9f08c8772" width="100%" alt="Electronics layout inside the cage">
 </td>
 <td width="50%" valign="top">
 <strong>Layout</strong><br><br>
