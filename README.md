@@ -193,5 +193,4 @@ Next:
 ---
 
 ## Author's Note
-
-**[TODO: Srisharan's note goes here]**
+This project was created to build a fun automotive toy for me to play in the snow. I decided to use the first snow as a time constraint for this build. This car is for pure enjoyment and to test my design capabilities and optimization capabilities within CAD. I designed and tested each part of this car, even creating an online simulation to map out the vehicle motion. I am really excited to build this out and play in the vast terrain around me. I hope you enjoy.
