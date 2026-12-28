@@ -17,7 +17,7 @@ A **3D-printed RC rock racer** built from scratch around a tube-frame chassis th
 
 | Spec | Value |
 |---|---|
-| Size (L × W × H) | 462 × 353 × 255 mm (18.2 × 13.9 × 10.1 in) |
+| Size (L × W × H) | 462 × 353 × 249 mm (18.2 × 13.9 × 9.8 in) |
 | Wheelbase | 290 mm (11.4 in) |
 | Weight | ~5.4 kg (11.9 lb) |
 | Drive | 4WD, front axle can be disconnected for RWD |
@@ -38,7 +38,7 @@ A **3D-printed RC rock racer** built from scratch around a tube-frame chassis th
 <strong>Printed Cage</strong><br><br>
 The cage is split into a <strong>nose</strong>, <strong>center</strong>, <strong>rear</strong>, <strong>windshield hoop</strong>, and <strong>canopy</strong>, so every piece fits on a <strong>256 mm</strong> print bed.<br><br>
 The nose and rear each bolt to the center with 12 screws. If one end breaks in a crash, only that section has to be reprinted.<br><br>
-The white canopy hinges forward so the batteries can be swapped without taking the car apart.
+The white canopy opens forward to swap the batteries. Its hinge sleeves sit almost flush with the roof, and one <strong>quarter-turn latch</strong> locks it at the back.
 </td>
 <td width="54%" valign="top">
 <img src="images/frame.jpg" width="100%" alt="Exploded cage sections">
@@ -110,12 +110,13 @@ A small servo slides a clutch collar on the output shaft to connect or release t
 
 ## Print Settings (ABS)
 
-There are **36** printed designs and **59** printed pieces, using about **2.8 kg** of ABS before supports.
+There are **34** printed designs and **56** printed pieces, using about **2.6 kg** of ABS before supports.
 
 | Parts | Walls | Infill |
 |---|---|---|
 | Suspension arms, uprights, steering rack arm | 8 | 100% |
 | Cage sections | 8 | 60% |
+| Gearbox front, diff lids, latch knob | 8 | 100% |
 | Wheels, belly skid, gearbox cradle | 6 | 60% |
 | Gearbox cover, clutch cap | 5 | 60% |
 | Canopy | 5 | 40% |
@@ -173,7 +174,7 @@ The radio is a RadioMaster Boxer, which I already own.
 
 Done:
 
-- [x] Full CAD assembly with suspension, 4WD drivetrain, and electronics
+- [x] Full 354-part CAD assembly with suspension, 4WD drivetrain, and electronics
 - [x] All printed parts switched to ABS
 - [x] New canopy with hidden hinge sleeves and a quarter-turn rear latch
 - [x] Suspension tuned to land a 4 ft drop without bottoming out (simulated)
