@@ -180,6 +180,7 @@ Done:
 - [x] Suspension tuned to land a 4 ft drop without bottoming out (simulated)
 - [x] Cage, suspension, and wheels strength tested in simulation
 - [x] Gearbox and diff cases strengthened to survive a jammed wheel (simulated)
+- [x] CAD files uploaded as STEP
 
 Next:
 
@@ -188,7 +189,6 @@ Next:
 - [ ] Get quotes for the machined aluminum and steel parts
 - [ ] Print the rest of the parts
 - [ ] Build it and drive it
-- [ ] Upload the CAD and print files
 
 ---
 
