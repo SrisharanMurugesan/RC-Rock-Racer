@@ -1,16 +1,30 @@
 # RC-Rock-Racer
+
 <p align="center">
-<img src="https://github.com/user-attachments/assets/5070f898-a7bb-444a-bd4b-ece69cf4d658" width="80%" alt="A - v26 full CAD assembly view">
+<img src="images/hero.jpg" width="85%" alt="A - Full CAD assembly">
 </p>
 
 <p align="center">
-<img src="[TODO: v21 hero render]" width="45%" alt="B - Hero view">
-<img src="[TODO: v21 x-ray render]" width="45%" alt="C - X-ray view">
+<img src="images/front.jpg" width="42%" alt="B - Front view">
+<img src="images/rear.jpg" width="42%" alt="C - Rear view">
 </p>
 
 ## Description
 
-A fully engineered **4WD RC rock racer** built around a triangulated tube-frame chassis designed to look like a welded rock bouncer cage. The truck is designed to be fast, handle snow and rough terrain, and climb rocks. This project includes the CAD model of the chassis, suspension, drivetrain, and electronics layout, along with a collision-check script that verifies every part clears at rest, with the suspension compressed, and drooped. The frame is designed to be SLS printed in nylon, while the parts that take the highest loads (gears, axles, shocks) are off-the-shelf metal parts so they can be replaced cheaply when they wear out.
+A **3D-printed RC rock racer** built from scratch around a tube-frame chassis that looks like a welded cage. It is designed to be fast, run in snow and rough terrain, and still climb rocks. The cage, suspension arms, uprights, wheels, and gearbox housings are all printed at home in **ABS**. The gears, shafts, bearings, and shocks are metal and mostly off the shelf, so parts that wear out are easy to replace.
+
+**Status: in design, not built yet.** Every performance number on this page is an estimate from the model.
+
+| Spec | Value |
+|---|---|
+| Size (L × W × H) | 462 × 353 × 255 mm (18.2 × 13.9 × 10.1 in) |
+| Wheelbase | 290 mm (11.4 in) |
+| Weight | ~5.4 kg (11.9 lb) |
+| Drive | 4WD, front axle can be disconnected for RWD |
+| Overall gear ratio | 20.3:1 |
+| Top speed | ~35 km/h (22 mph) |
+| Clearance under the belly | ~82 mm (3.2 in) |
+| Tires | 149 mm (5.85 in) |
 
 ---
 
@@ -20,180 +34,163 @@ A fully engineered **4WD RC rock racer** built around a triangulated tube-frame 
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<strong>Full Triangulated Tube Frame</strong><br><br>
-The chassis has no flat plate rails; the whole frame is triangulated tube. It has level front rails, a raked windshield, a fastback roof sloping to the rear, a large X-brace on each side of the cab, a V-shaped belly, and zig-zag trusses at the front and rear. From above, it is narrow at the front, widest at the cab, and tapers toward the rear.<br><br>
-<strong>Length:</strong> ~439 mm (17 in)<br>
-<strong>Width at cab:</strong> ~167 mm<br>
-<strong>Total weight:</strong> ~2.3 kg (frame ~370 g)<br>
-<strong>Weight balance:</strong> 52% front / 48% rear
+<td width="46%" valign="top">
+<strong>Printed Cage</strong><br><br>
+The cage is split into a <strong>nose</strong>, <strong>center</strong>, <strong>rear</strong>, <strong>windshield hoop</strong>, and <strong>canopy</strong>, so every piece fits on a <strong>256 mm</strong> print bed.<br><br>
+The nose and rear each bolt to the center with 12 screws. If one end breaks in a crash, only that section has to be reprinted.<br><br>
+The white canopy hinges forward so the batteries can be swapped without taking the car apart.
 </td>
-<td width="50%" valign="top">
-<img src="[TODO: frame-only render]" width="450" alt="Tube Frame Chassis">
+<td width="54%" valign="top">
+<img src="images/frame.jpg" width="100%" alt="Exploded cage sections">
 </td>
 </tr>
 </table>
 
-### Suspension & Steering
+### Independent Suspension
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="[TODO: suspension render]" width="85%" alt="Suspension and Steering">
+<td width="54%" valign="top">
+<img src="images/corner.jpg" width="100%" alt="Front left suspension corner, wheel removed">
 </td>
-<td width="50%" valign="top">
-<strong>Solid Axle 4-Link Suspension</strong>
-<br><br>
-Both axles are solid and held by 4 links each (8 total). The front frame mounts were moved back so all links are about the same length (<strong>102–111 mm</strong>), letting the front and rear behave the same. All four shocks are the same length and mount at the same height, so only one shock size is needed. Each shock mount is triangulated back into the frame to resist torque twist.
-<br><br>
-Front droop is limited to <strong>20 mm</strong> with limit straps to protect the front driveshaft. Steering runs through steering arms, a tie rod, and a drag link routed in front of the axle, with the servo mounted flat on the front axle. Steering stops are set at about <strong>35°</strong>, and the tires clear the frame up to 40°.
-</td>
-</tr>
-</table>
-
-### 4WD Drivetrain
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<strong>Power Path: Motor to Wheels</strong><br><br>
-<strong>1) Spur:</strong> 13T pinion drives a 57T spur gear (<strong>4.38:1</strong>)<br>
-<strong>2) Transfer:</strong> two 40T gears bring power down to the output shaft (1:1)<br>
-<strong>3) Driveshafts:</strong> one output shaft drives the front and rear driveshafts full time; each driveshaft telescopes with a U-joint at both ends<br>
-<strong>4) Ring & pinion:</strong> 8T pinion turns a 37T ring gear 90° (<strong>4.63:1</strong>), with the pinion 12 mm above axle center for gentle driveshaft angles<br>
-<strong>5) Open diff → axle shafts → 12 mm hex hubs</strong>, with CV joints at the front knuckles so the wheels can steer while driven<br><br>
-<strong>Overall ratio:</strong> 4.38 × 1 × 4.63 = <strong>20.3:1</strong>
-</td>
-<td width="50%" valign="top">
-<img src="[TODO: drivetrain render]" width="450" alt="4WD Drivetrain">
+<td width="46%" valign="top">
+<strong>Double A-Arms on All Four Corners</strong><br><br>
+Each wheel moves on its own upper and lower arm, with an oil-filled shock passing through the upper arm. The arms are thick printed plates instead of thin legs, which spreads the landing loads.<br><br>
+All four shocks are the same, <strong>120 mm</strong> eye to eye. The rear uses a stiffer spring because its shocks mount closer to the chassis.<br><br>
+The front wheels steer <strong>22°</strong> each way through a sliding rack, driven by a servo in the nose.
 </td>
 </tr>
 </table>
 
-The transmission sits on a reinforced **4 mm** cradle bolted across the belly, with side gussets, since every bit of motor torque passes through it. The gearbox sits at the rear of the motor so the front driveshaft stays long and shallow.
+### Drivetrain
 
-| Driveshaft | Compressed | At rest | Drooped |
-|---|---|---|---|
-| Front | 11° | 13° | 27° (24.6° with droop limit) |
-| Rear | 8° | 9° | 20° |
+<p align="center">
+<img src="images/drive.jpg" width="49%" alt="Complete 4WD drivetrain">
+<img src="images/gear.jpg" width="46.5%" alt="Gearbox gears">
+</p>
 
-### Performance (estimated)
+One motor drives both axles through a center gearbox, two telescoping driveshafts, and a differential at each end.
 
-| Check | Result |
-|---|---|
-| Top speed | ~35 km/h (22 mph) at 20:1 |
-| Side tip-over angle | ~54° |
-| Climb angle before flipping backward | ~56° |
-| Breakover angle | ~52° |
-| Ground clearance | 71 mm at skid plate, 46 mm at diffs |
-| Center of gravity height | ~101 mm |
-| Collisions | Zero at rest, compressed 30 mm, and drooped 20 mm |
+| Stage | Teeth | Ratio |
+|---|---|---|
+| Motor pinion → first gear | 14 → 60 | 4.29:1 |
+| Second pinion → output gear | 30 → 50 | 1.67:1 |
+| Ring and pinion, in each diff | 13 → 37 | 2.85:1 |
+| **Overall** | | **20.3:1** |
+
+A small servo slides a clutch collar on the output shaft to connect or release the front axle. **4WD** is for rocks and snow, and **RWD** is for sliding around.
 
 ---
 
 ## Electronics
 
-| Component | Part | Price |
-|---|---|---|
-| Transmitter | RadioMaster Boxer (ExpressLRS) | Owned |
-| Receiver | RadioMaster ER4 ELRS PWM receiver | $14.99 |
-| Motor + ESC | 3650 4300 kV sensorless brushless + 60 A waterproof ESC | $37.48 |
-| Steering Servo | DS3225, 25 kg·cm, metal gear, waterproof | ~$26 |
-| UBEC | 8 A, set to **6 V** | ~$14 |
-| Battery | 2S LiPo, ~3200 mAh, shorty, XT60 | ~$25–35 |
-| Small parts | XT60 plugs, servo extension, heat shrink | ~$15 |
-| **Total** | (without charger) | **~$135** |
-
-**Wiring:**
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="images/elec.jpg" width="100%" alt="Electronics layout inside the cage">
+</td>
+<td width="50%" valign="top">
+<strong>Layout</strong><br><br>
+<strong>Orange:</strong> saddle pack battery, one half on each side of the motor to keep the weight centered<br><br>
+<strong>Silver:</strong> brushless motor<br><br>
+<strong>Dark blue:</strong> speed controller, behind the cab<br><br>
+<strong>Light blue:</strong> 4WD shift servo<br><br>
+<strong>Purple:</strong> steering servo, in the nose
+</td>
+</tr>
+</table>
 
 - **CH1:** steering servo
-- **CH2:** ESC throttle (red pin pulled so the ESC's BEC doesn't fight the UBEC)
-- **Spare port:** UBEC 6 V output, powering the receiver and servo
-- ER4 voltage wire to the battery leads for live pack voltage on the Boxer
-
-**ESC settings:** drag brake **50%+** so the truck holds on slopes, low-voltage cutoff at **3.4 V/cell (6.8 V)** so the UBEC never runs short.
-
-**Placement:** the ESC sits on the right transmission cradle bracket, the UBEC on the left, and the receiver in a sealed box behind the motor to keep out snow.
-
-| Check | Need | Have | Result |
-|---|---|---|---|
-| ESC current (20:1) | 46 A worst case | 60 A | Pass |
-| Battery current | 46 A | 160 A | Pass |
-| UBEC current | ~3 A | 8 A | Pass |
-| Receiver voltage | 4.5–8.4 V | 6 V | Pass |
-| Servo torque | ~2 kg·cm | ~23 kg·cm | Pass |
-| Motor fit | 36 × 58 mm space | 36 × 50 mm | Pass |
+- **CH2:** speed controller
+- **CH3:** 4WD / RWD shift servo
+- A separate **6 V** regulator powers the receiver and both servos, so a stalled steering servo can't reset the radio
+- The receiver sits in a sealed box to keep out melted snow
 
 ---
 
-## Printed vs. Bought
+## Print Settings (ABS)
 
-| Part | Printed or Bought | Why |
+There are **36** printed designs and **59** printed pieces, using about **2.8 kg** of ABS before supports.
+
+| Parts | Walls | Infill |
 |---|---|---|
-| Frame, cradle, mounts, brackets, skid plate, battery tray, receiver box, servo mount, snow panels | Printed (SLS nylon) | Structural shapes where custom design pays off; nylon flexes and absorbs hits |
-| Transmission gears, ring and pinion, differential gears | Bought, metal | Gear teeth take huge concentrated loads and would strip in nylon |
-| Driveshafts, CV joints, axle shafts | Bought, metal | Carry full motor torque |
-| Axle housings | Bought (v1) | Must hold gears in precise alignment |
-| Shocks, rod ends, bearings, screws | Bought | Need precision and sealing |
+| Suspension arms, uprights, steering rack arm | 8 | 100% |
+| Cage sections | 8 | 60% |
+| Wheels, belly skid, gearbox cradle | 6 | 60% |
+| Gearbox cover, clutch cap | 5 | 60% |
+| Canopy | 5 | 40% |
+| Battery and electronics trays | 4 | 40% |
 
----
-
-## Manufacturing (SLS)
-
-The frame is designed for a **Formlabs Fuse 1+** SLS printer. SLS needs no support material and prints nearly equal strength in every direction, so the full 3D tube frame can be printed as designed.
-
-- **Material:** Nylon 11 or Nylon 12 Tough (tougher in crashes and cold than standard Nylon 12)
-- **Split:** the frame is split at the dash bar into two pieces that fit the **165 × 165 × 300 mm** build volume, joined with sleeve joints
-- **Tubes:** hollow **10 mm** tubes with powder escape holes, lighter and stiffer for their weight
-- **Shock brackets:** separate bolt-on parts, so a broken bracket is a cheap reprint
-- **Threads:** metal threaded inserts at all bolt points
-
-| Material | Elongation at Break | Impact Strength (notched Izod) |
-|---|---|---|
-| Nylon 12 | 11% | 32 J/m |
-| Nylon 12 Tough | 25% | 60 J/m |
-| Nylon 11 | 40% | 71 J/m |
+- Use an **enclosed printer** with little or no part fan, so the layers bond and large parts don't warp
+- Ventilate the room, since ABS gives off fumes
+- Print **one front lower arm first** and try to break it by hand before printing the rest
 
 ---
 
 ## Bill of Materials
 
-1) Electronics listed above
-2) **[TODO: front and rear axles with diffs]**
-3) **[TODO: center transmission]**
-4) **[TODO: telescoping driveshafts (2)]**
-5) **[TODO: shocks (4), ~90 mm]**
-6) **[TODO: links (8) with rod ends]**
-7) Wheels and tires: ~145 mm (5.7 in) deep-lug tires on beadlock wheels **[TODO: exact part]**
-8) M3 screws, nylon-insert locknuts, threaded inserts, bearings
-9) 2S LiPo balance charger and fireproof charging bag
+| Part | Qty | Approx. price |
+|---|---|---|
+| 3650 brushless motor, 4300 kV, with 60 A waterproof speed controller | 1 set | $38 |
+| 2S 5700 mAh saddle pack LiPo (Gens Ace) | 1 | $45 |
+| Low-profile waterproof steering servo, 20 kg·cm or more | 1 | $35 |
+| RadioMaster ER4 receiver | 1 | $15 |
+| MG90S shift servo | 1 | $3 |
+| Pro-Line Badlands 3.8 in tires | 2 pairs | $70 |
+| Traxxas 6788 differential, 13/37 | 2 | $70 |
+| Hot Racing 120 mm oil shocks | 2 pairs | $58 |
+| Hot Racing 17 mm wheel hubs | 1 set | $28 |
+| Traxxas 14-tooth steel pinion | 1 | $8 |
+| **Subtotal** | | **~$370** |
+
+Still to be priced:
+
+1) Steel gears: 30, 50, and 60 teeth, 0.8 module
+2) CV half-shafts (4) and center driveshafts (2)
+3) Machined parts: aluminum diff cases and pinion holders, hardened steel output shaft and clutch parts
+4) Shock springs, bearings, ball studs, rod ends, and steel rod
+5) M3 screws and brass heat-set inserts
+6) 6 V regulator, LiPo charger, and ABS filament
+
+The radio is a RadioMaster Boxer, which I already own.
 
 ---
 
 ## Notes on Assembly
 
-- Remove the red wire from the ESC's receiver plug before connecting the UBEC.
-- Set and test the failsafe with the wheels off the ground: switch off the Boxer while applying throttle; the wheels must stop.
-- Set the steering endpoints on the Boxer so the servo stops just before the 35° steering stops.
-- Seal the receiver box and put dielectric grease on connectors for snow.
-- Unplug the battery after every run; the UBEC drains it even with the truck off.
-- After snow runs, dry the truck and oil the bearings to prevent rust.
+- Buy and **measure the diffs, half-shafts, shocks, and steering servo first**. The printed parts around them depend on their real sizes.
+- Melt in the brass inserts while the parts are still separate.
+- Drill the hinge holes to **4.1 mm** so the arms swing freely.
+- Pull the red wire out of the speed controller plug, since the 6 V regulator powers the receiver.
+- Set the failsafe to zero throttle and test it with the wheels off the ground.
+- Dry the car and oil the bearings after every snow run.
 
 ---
 
 ## Project Status
 
-- [x] Tube-frame chassis design and collision check
-- [x] 4WD drivetrain layout (v20) and detailed drivetrain/electronics model (v21)
-- [x] Electronics selected and verified
-- [ ] SLS changes (two-piece split, narrower cab, bolt-on shock brackets, hollow tubes)
-- [ ] Snow side panels
-- [ ] Final parts list for axles, shocks, and tires
-- [ ] Final CAD and print files
-- [ ] Build and test
+**Designed and tested in simulation. Nothing has been printed or built yet.**
+
+Done:
+
+- [x] Full CAD assembly with suspension, 4WD drivetrain, and electronics
+- [x] All printed parts switched to ABS
+- [x] New canopy with hidden hinge sleeves and a quarter-turn rear latch
+- [x] Suspension tuned to land a 4 ft drop without bottoming out (simulated)
+- [x] Cage, suspension, and wheels strength tested in simulation
+- [x] Gearbox and diff cases strengthened to survive a jammed wheel (simulated)
+
+Next:
+
+- [ ] Test print one front lower arm and try to break it
+- [ ] Buy and measure the diffs, half-shafts, shocks, and steering servo
+- [ ] Get quotes for the machined aluminum and steel parts
+- [ ] Print the rest of the parts
+- [ ] Build it and drive it
+- [ ] Upload the CAD and print files
 
 ---
 
 ## Author's Note
 
-**[TODO: Your story — why you built it, what you learned, and how it drives. Your other repos end with "I hope you enjoy!"]**
+**[TODO: Srisharan's note goes here]**
